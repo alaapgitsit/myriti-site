@@ -1,8 +1,9 @@
 <!doctype html>
 <html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>रीति: परिवार के लिए गीता, आरती और कहानियाँ</title><meta name="description" content="भारतीय परिवारों के लिए गीता, आरती, कहानियाँ और त्योहार, अंग्रेज़ी और हिंदी में">
-<link rel="icon" href="icon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="icon" href="icon.png">
 <style>
+@font-face{font-family:'Plus Jakarta Sans';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/PlusJakartaSans_400Regular.ttf) format('truetype')}@font-face{font-family:'Plus Jakarta Sans';font-weight:600;font-style:normal;font-display:swap;src:url(fonts/PlusJakartaSans_600SemiBold.ttf) format('truetype')}@font-face{font-family:'Plus Jakarta Sans';font-weight:800;font-style:normal;font-display:swap;src:url(fonts/PlusJakartaSans_800ExtraBold.ttf) format('truetype')}@font-face{font-family:'Mukta';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/Mukta_400Regular.ttf) format('truetype')}@font-face{font-family:'Mukta';font-weight:600;font-style:normal;font-display:swap;src:url(fonts/Mukta_600SemiBold.ttf) format('truetype')}@font-face{font-family:'Mukta';font-weight:700;font-style:normal;font-display:swap;src:url(fonts/Mukta_700Bold.ttf) format('truetype')}
 :root{--bg:#FFDE22;--ink:#111844;--soft:#3C4268;--pink:#FF414E;--card:#fff}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Mukta','Plus Jakarta Sans',system-ui,sans-serif}
 a{color:var(--ink)}main{max-width:760px;margin:0 auto;padding:24px 16px 56px}
@@ -13,16 +14,32 @@ h1{font-size:clamp(32px,7vw,52px);line-height:1.08;margin:0 0 12px;letter-spacin
 .lead{font-size:20px;margin:0 0 8px}.soon{display:inline-block;margin:12px 0 28px;background:var(--ink);color:#fff;border-radius:999px;padding:10px 18px;font-weight:600}
 .shots{display:flex;gap:12px;overflow-x:auto;padding-bottom:8px;margin:0 -16px 28px;padding-left:16px;padding-right:16px;scroll-snap-type:x mandatory}
 .shots img{width:220px;height:auto;border-radius:20px;flex:none;scroll-snap-align:start}
+.heroimg{display:none}
 .card{background:var(--card);border-radius:24px;padding:22px 22px 14px;margin:0 0 16px}
 .card h2{font-size:20px;margin:0 0 8px}.card ul{margin:0;padding-left:20px}.card li{margin:0 0 8px}.card p{margin:0 0 10px}
+@media (min-width:720px){
+ main{max-width:1040px;padding:36px 32px 64px}
+ .lead{font-size:22px;max-width:36em}
+ .grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}.grid .card{margin:0}
+ .shots{margin:0 0 36px;padding:0 0 8px}.shots img{width:240px}
+ footer{margin-top:40px}
+}
+@media (min-width:1024px){
+ .hero{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;margin-bottom:40px}
+ .heroimg{display:block;width:100%;max-width:360px;height:auto;border-radius:28px;justify-self:center;box-shadow:0 24px 48px rgba(17,24,68,.18)}
+ .soon{margin-bottom:0}
+ .shots{justify-content:center}.shots img{width:200px}
+ .shots img:first-child{display:none}
+}
 footer{font-size:15px;color:var(--soft);margin-top:28px}footer a{margin-right:16px;font-weight:600;color:var(--ink)}
 </style></head><body><main>
 <div class="top"><a class="mark" href="hi.html" aria-label="रीति होम">riti<b>.</b></a><a class="lang" href="index.html">Read in English</a></div>
-<h1>परिवार के लिए रोज़ की रीति</h1>
+<div class="hero"><div><h1>परिवार के लिए रोज़ की रीति</h1>
 <p class="lead">पूरे परिवार के लिए रोज़ कुछ मिनट: गीता, आरती, कहानियाँ और त्योहार, अंग्रेज़ी और रोज़ की हिंदी में। 7 दिन सब कुछ फ़्री में आज़माइए।</p>
-<span class="soon">जल्द ही Google Play और App Store पर।</span>
+<span class="soon">जल्द ही Google Play और App Store पर।</span></div>
+<img class="heroimg" src="shots/hi-1.jpg" alt="दिन की शुरुआत 90 सेकंड में" width="540" height="960"></div>
 <div class="shots" aria-label="रीति ऐप की स्क्रीन"><img src="shots/hi-1.jpg" alt="दिन की शुरुआत 90 सेकंड में" width="540" height="960" loading="lazy"><img src="shots/hi-2.jpg" alt="मतलब समझते हुए साथ गाइए" width="540" height="960" loading="lazy"><img src="shots/hi-3.jpg" alt="सोते समय कहानियाँ, आवाज़ के साथ" width="540" height="960" loading="lazy"><img src="shots/hi-4.jpg" alt="गीता पाँच लंबाई में" width="540" height="960" loading="lazy"><img src="shots/hi-5.jpg" alt="माँ-बाप, बच्चे, दादा-दादी" width="540" height="960" loading="lazy"></div>
-<section class="card"><h2>इसमें क्या है</h2><ul><li>भगवद् गीता: 18 अध्याय, पूरे 700 श्लोक, पाँच लंबाई में, 90 सेकंड से लेकर पूरी पढ़ाई तक</li><li>हनुमान चालीसा, एक-एक चौपाई करके, 40 दिन के प्लान के साथ</li><li>12 आरतियाँ और मंत्र, शब्दों, मतलब और साथ गाने वाले ट्रैक के साथ</li><li>बच्चों की 256 कहानियाँ और भगवान की 169 कहानियाँ, पढ़कर सुनाई जाती हैं, चलती तस्वीरों के साथ</li><li>रामायण 21 एपिसोड में और महाभारत 24 एपिसोड में</li><li>पंचतंत्र की 60 कहानियाँ, हर एक के साथ एक सीख</li><li>93 त्योहारों के पैक, अगले त्योहार के काउंटडाउन के साथ</li><li>10 छोटे ध्यान, साँस वाले गोले के साथ</li><li>1,000 से ज़्यादा नाम: कैसे बोलें और उनका मतलब क्या है</li></ul></section>
-<section class="card"><h2>पूरे परिवार के लिए</h2><ul><li>पाँच प्रोफ़ाइल तक: एक आपकी, हर बच्चे की एक, और एक दादा-दादी या नाना-नानी की</li><li>किड मोड में आसान शब्द, और एल्डर मोड में बड़े अक्षर और कम ऑप्शन</li><li>हर कोई अंग्रेज़ी या हिंदी चुनता है, और कभी भी बदल सकता है</li><li>आराम से चलने वाली स्ट्रीक, हफ़्ते में एक दिन की छुट्टी के साथ, और हफ़्ते में एक बार परिवार के साथ एक पल</li></ul></section>
+<div class="grid"><section class="card"><h2>इसमें क्या है</h2><ul><li>भगवद् गीता: 18 अध्याय, पूरे 700 श्लोक, पाँच लंबाई में, 90 सेकंड से लेकर पूरी पढ़ाई तक</li><li>हनुमान चालीसा, एक-एक चौपाई करके, 40 दिन के प्लान के साथ</li><li>12 आरतियाँ और मंत्र, शब्दों, मतलब और साथ गाने वाले ट्रैक के साथ</li><li>बच्चों की 256 कहानियाँ और भगवान की 169 कहानियाँ, पढ़कर सुनाई जाती हैं, चलती तस्वीरों के साथ</li><li>रामायण 21 एपिसोड में और महाभारत 24 एपिसोड में</li><li>पंचतंत्र की 60 कहानियाँ, हर एक के साथ एक सीख</li><li>93 त्योहारों के पैक, अगले त्योहार के काउंटडाउन के साथ</li><li>10 छोटे ध्यान, साँस वाले गोले के साथ</li><li>1,000 से ज़्यादा नाम: कैसे बोलें और उनका मतलब क्या है</li></ul></section>
+<section class="card"><h2>पूरे परिवार के लिए</h2><ul><li>पाँच प्रोफ़ाइल तक: एक आपकी, हर बच्चे की एक, और एक दादा-दादी या नाना-नानी की</li><li>किड मोड में आसान शब्द, और एल्डर मोड में बड़े अक्षर और कम ऑप्शन</li><li>हर कोई अंग्रेज़ी या हिंदी चुनता है, और कभी भी बदल सकता है</li><li>आराम से चलने वाली स्ट्रीक, हफ़्ते में एक दिन की छुट्टी के साथ, और हफ़्ते में एक बार परिवार के साथ एक पल</li></ul></section></div>
 <footer><p><a href="privacy.hi.html">प्राइवेसी पॉलिसी</a><a href="terms.hi.html">इस्तेमाल की शर्तें</a><a href="support.hi.html">मदद और सपोर्ट</a></p><p>© 2026 The Advice Brewery Pte Ltd, Singapore</p></footer>
 </main></body></html>
